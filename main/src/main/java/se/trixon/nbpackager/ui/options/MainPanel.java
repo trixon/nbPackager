@@ -18,8 +18,8 @@ package se.trixon.nbpackager.ui.options;
 import java.awt.BorderLayout;
 import javafx.scene.Scene;
 import javax.swing.JPanel;
+import se.trixon.almond.fx.FxHelper;
 import se.trixon.almond.nbp.fx.FxPanel;
-import se.trixon.almond.util.fx.FxHelper;
 import se.trixon.nbpackager.Options;
 
 final class MainPanel extends JPanel {

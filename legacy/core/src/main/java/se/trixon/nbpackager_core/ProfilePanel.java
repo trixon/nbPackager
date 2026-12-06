@@ -20,7 +20,7 @@ import java.util.logging.Logger;
 import java.util.prefs.BackingStoreException;
 import java.util.prefs.Preferences;
 import org.apache.commons.lang3.SystemUtils;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import static se.trixon.nbpackager_core.Options.*;
 
 /**

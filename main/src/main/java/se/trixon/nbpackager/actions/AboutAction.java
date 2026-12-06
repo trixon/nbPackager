@@ -18,11 +18,12 @@ package se.trixon.nbpackager.actions;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import org.openide.awt.ActionID;
+import se.trixon.almond.core.PomInfo;
+import se.trixon.almond.core.SystemHelper;
 import se.trixon.almond.nbp.core.ModuleHelper;
 import se.trixon.almond.nbp.dialogs.NbAbout;
-import se.trixon.almond.util.PomInfo;
-import se.trixon.almond.util.SystemHelper;
-import se.trixon.almond.util.swing.AboutModel;
+import se.trixon.almond.swing.AboutModel;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.nbpackager.NbPackager;
 import se.trixon.nbpackager.core.Task;
 
@@ -35,7 +36,7 @@ public final class AboutAction implements ActionListener {
     @Override
     public void actionPerformed(ActionEvent e) {
         var pomInfo = new PomInfo(Task.class, "se.trixon.nbpackager", "main");
-        var aboutModel = new AboutModel(SystemHelper.getBundle(NbPackager.class, "about"), SystemHelper.getResourceAsImageIcon(NbPackager.class, "about_logo.png"));
+        var aboutModel = new AboutModel(SystemHelper.getBundle(NbPackager.class, "about"), SwingHelper.getResourceAsImageIcon(NbPackager.class, "about_logo.png"));
         aboutModel.setAppDate(ModuleHelper.getBuildTime(NbPackager.class));
         aboutModel.setAppVersion(pomInfo.getVersion());
 

@@ -18,8 +18,8 @@ package se.trixon.nbpackager.ui;
 import javafx.scene.control.Label;
 import javafx.scene.input.MouseButton;
 import javafx.scene.layout.VBox;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.editable_list.EditableListCell;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.editable_list.EditableListCell;
 import se.trixon.nbpackager.core.ExecutorManager;
 import se.trixon.nbpackager.core.Task;
 

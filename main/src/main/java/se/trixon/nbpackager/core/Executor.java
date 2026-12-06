@@ -56,7 +56,7 @@ import org.openide.windows.OutputEvent;
 import se.trixon.almond.nbp.output.OutputAdapter;
 import se.trixon.almond.nbp.output.OutputHelper;
 import se.trixon.almond.nbp.output.OutputLineMode;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.nbpackager.Options;
 import static se.trixon.nbpackager.Options.*;
 

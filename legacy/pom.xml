@@ -83,11 +83,6 @@
                 <artifactId>core</artifactId>
                 <version>${project.version}</version>
             </dependency>
-            <dependency>
-                <groupId>se.trixon.almond</groupId>
-                <artifactId>almond-util</artifactId>
-                <version>${almond.version}</version>
-            </dependency>
         </dependencies>
     </dependencyManagement>
 

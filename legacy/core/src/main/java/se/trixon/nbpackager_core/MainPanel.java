@@ -25,7 +25,7 @@ import java.util.logging.Logger;
 import java.util.prefs.BackingStoreException;
 import javax.swing.DefaultComboBoxModel;
 import javax.swing.JButton;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.util.GraphicsHelper;
 import se.trixon.almond.util.Log;
 import se.trixon.almond.util.SystemHelper;

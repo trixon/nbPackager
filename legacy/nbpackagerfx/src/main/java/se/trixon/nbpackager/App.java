@@ -34,7 +34,7 @@ import javafx.stage.WindowEvent;
 import org.apache.commons.lang3.SystemUtils;
 import org.controlsfx.control.action.Action;
 import org.controlsfx.control.action.ActionUtils;
-import se.trixon.almond.util.Dict;
+import se.trixon.almond.assets.dictionaries.Dict;
 import se.trixon.almond.util.PomInfo;
 import se.trixon.almond.util.SnapHelperFx;
 import se.trixon.almond.util.SystemHelper;

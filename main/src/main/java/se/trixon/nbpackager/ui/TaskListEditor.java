@@ -24,12 +24,12 @@ import javax.swing.SwingUtilities;
 import org.openide.DialogDescriptor;
 import org.openide.DialogDisplayer;
 import org.openide.util.Exceptions;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
+import se.trixon.almond.fx.component.editable_list.EditableList;
 import se.trixon.almond.nbp.fx.FxDialogPanel;
 import se.trixon.almond.nbp.fx.NbEditableList;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.editable_list.EditableList;
-import se.trixon.almond.util.swing.SwingHelper;
+import se.trixon.almond.swing.SwingHelper;
 import se.trixon.nbpackager.NbPackager;
 import static se.trixon.nbpackager.NbPackager.KEY_INFO;
 import se.trixon.nbpackager.core.ExecutorManager;
@@ -44,11 +44,11 @@ import se.trixon.nbpackager.core.TaskManager;
  */
 public class TaskListEditor {
 
+    private final FxDialogPanel mDialogPanel;
     private EditableList<Task> mEditableList;
-    private final TaskManager mTaskManager = TaskManager.getInstance();
     private final ExecutorManager mExecutorManager = ExecutorManager.getInstance();
     private final TaskEditor mTaskEditor;
-    private final FxDialogPanel mDialogPanel;
+    private final TaskManager mTaskManager = TaskManager.getInstance();
 
     public TaskListEditor() {
         init();

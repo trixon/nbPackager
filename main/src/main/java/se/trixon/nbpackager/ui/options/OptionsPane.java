@@ -21,10 +21,10 @@ import javafx.scene.control.TextField;
 import javafx.scene.layout.GridPane;
 import javafx.scene.layout.Priority;
 import javax.swing.JFileChooser;
+import se.trixon.almond.assets.dictionaries.Dict;
+import se.trixon.almond.fx.FxHelper;
 import se.trixon.almond.nbp.Almond;
-import se.trixon.almond.util.Dict;
-import se.trixon.almond.util.fx.FxHelper;
-import se.trixon.almond.util.fx.control.FileChooserPaneSwingFx;
+import se.trixon.almond.swingfx.component.FileChooserPaneSwingFx;
 import se.trixon.nbpackager.Options;
 
 /**
